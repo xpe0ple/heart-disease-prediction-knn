@@ -37,6 +37,3 @@ Model dievaluasi menggunakan:
 
 ## Conclusion
 Berdasarkan hasil evaluasi, model KNN mampu melakukan klasifikasi penyakit jantung dengan akurasi sekitar 59.02%. Hasil ini masih dapat ditingkatkan dengan normalisasi data, pencarian nilai K terbaik, dan penggunaan algoritma pembanding seperti Decision Tree, Random Forest, atau Logistic Regression.
-
-## Author
-Putra Ananda
